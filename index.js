@@ -27,6 +27,7 @@ app.use(express.json()); // lets the server read JSON request bodies
 // GET /  — health check (proves the server is running)
 app.get("/", (req, res) => {
   res.json({
+    name: "Batemi Stuart's backend API",
     status:  "online",
     message: "Portfolio API is running",
     version: "1.0.0",
@@ -39,7 +40,7 @@ app.get("/profile", (req, res) => {
     name:     "BATEMI STUART HEDDI",
     title:    "EASTC/BDTS/24/01102",
     subtitle: "Data Science Student",
-    bio:      "I build things for the web. Currently studying Cloud Computing and learning to deploy full-stack applications using Vercel and Render.",
+    bio:      "A data science student and experienced system analyst passionate about leveraging advanced analytics to solve real-world problems. I believe the future of global progress lies in creating intelligent, sustainable systems that drive efficiency, financial inclusion, and smarter infrastructure for everyone.",
     email:    "heddibatemi@yahoo.com",
     github:   "https://github.com/stuartbatemi",
     linkedin: "https://www.linkedin.com/in/stuartbatemi55",
